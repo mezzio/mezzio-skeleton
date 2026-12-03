@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "4f228be1d9ed7cd90219c8eaf9a21638",
+    "content-hash": "851a5e072a76c32d69c3fde6591795a8",
     "packages": [
         {
             "name": "brick/varexporter",
@@ -3409,27 +3409,27 @@
         },
         {
             "name": "elie29/zend-phpdi-config",
-            "version": "v10.0.5",
+            "version": "v11.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/elie29/zend-di-config.git",
-                "reference": "4f38495ca19bce5457741d1eee088082e419c7ff"
+                "reference": "910d0a2c2d97cefa7ba9fc1cdcf6e2b32ba17fbc"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/elie29/zend-di-config/zipball/4f38495ca19bce5457741d1eee088082e419c7ff",
-                "reference": "4f38495ca19bce5457741d1eee088082e419c7ff",
+                "url": "https://api.github.com/repos/elie29/zend-di-config/zipball/910d0a2c2d97cefa7ba9fc1cdcf6e2b32ba17fbc",
+                "reference": "910d0a2c2d97cefa7ba9fc1cdcf6e2b32ba17fbc",
                 "shasum": ""
             },
             "require": {
-                "laminas/laminas-stdlib": "^3.12",
-                "php": "^8.2",
+                "laminas/laminas-stdlib": "^3.22",
+                "php": "^8.3",
                 "php-di/php-di": "^7.0"
             },
             "require-dev": {
                 "mikey179/vfsstream": "^1.6",
                 "phpro/grumphp": "^2.0",
-                "phpunit/phpunit": "^11.0"
+                "phpunit/phpunit": "^12.0"
             },
             "bin": [
                 "bin/add-autowires-entry"
@@ -3466,8 +3466,8 @@
                 "issues": "https://github.com/elie29/zend-di-config/issues",
                 "source": "https://github.com/elie29/zend-di-config"
             },
-            "time": "2026-09-18T06:33:52+00:00",
-            "published-time": "2026-09-18T06:38:12+00:00"
+            "time": "2026-12-03T14:51:17+00:00",
+            "published-time": "2026-12-03T14:53:08+00:00"
         },
         {
             "name": "felixfbecker/language-server-protocol",
